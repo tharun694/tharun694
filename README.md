@@ -7,7 +7,9 @@ I build backend services that put LLMs to work in real applications, with fallba
 🤖 Featured AI Project
 AI Customer Support Agent
 
-Users submit an issue and get a context-aware AI reply by email.
+Users submit an issue and get a context-aware AI reply by email.[README.md](https://github.com/user-attachments/files/36892439/README.md)
+[README.md](https://github.com/user-attachments/files/36892434/README.md)
+
 
 LLM orchestration layer built with Spring AI and the Grok API
 Fallback handling for API failures
