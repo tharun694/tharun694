@@ -1,63 +1,39 @@
-## Hi there 👋
----
-Here are some ideas to get you started:
+Hi, I'm Tharun 👋
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-<!-- Top Badges -->
-![Visitor Badge](https://badges.pufler.dev/visits/tharun694/tharun694)
-![GitHub Stars](https://img.shields.io/github/stars/tharun694?style=social)
-![Last Commit](https://img.shields.io/github/last-commit/tharun694/tharun694)
+AI Application Developer | Java, Spring Boot, Spring AI
 
-# Hi, I’m **Tharun Prakash** 👋
+I build backend services that put LLMs to work in real applications, with fallback handling, secure APIs and deployed frontends. 2025 B.E. Computer Science graduate from Anna University, based in Chennai.
 
-**Backend Developer** | Java • Spring Boot • MySQL • JavaScript | Passionate about scalable systems and clean code
+🤖 Featured AI Project
+AI Customer Support Agent
 
----
+Users submit an issue and get a context-aware AI reply by email.
 
-##  GitHub Stats
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=tharun694&show_icons=true&theme=radical)](https://github.com/tharun694)
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs?username=tharun694&layout=compact)](https://github.com/tharun694)
+LLM orchestration layer built with Spring AI and the Grok API
+Fallback handling for API failures
+Email delivery over Brevo's REST API, which works around cloud SMTP port blocking
+Deployed on Netlify and Render with managed PostgreSQL
 
----
+Live demo · Frontend code
 
-##  Tech Stack
-- **Languages:** Java,  SQL, JavaScript  
-- **Frameworks:** Spring Boot, Spring Data JPA  
-- **Frontend:** HTML5, CSS3, JavaScript, TailwindCSS  
-- **Databases:** MySQL, H2  
-- **Tools:** Git, GitHub, Postman
+🛠️ Backend Projects
+Project	Highlights	Links
+Distributed Digital Wallet	Prevents double-spending with transactions and pessimistic locking	Live · Code
+FinDashboard	Finance REST APIs with JWT authentication and role-based access	Live · Code
+🧰 Tech Stack
+AI: Spring AI, LLM API integration
+Backend: Java, Spring Boot, Spring Security, Spring Data JPA, Hibernate, REST APIs
+Data: PostgreSQL, MySQL, MongoDB
+Frontend: React, TypeScript
+DevOps: Docker, GitHub Actions, Linux, Render, Netlify, Vercel
+💼 Experience
+Backend Engineering Intern, Marmin.ai (Dec 2025 – Jan 2026): event-driven billing compliance pipelines with Spring Boot and MongoDB
+Frontend Intern, TechnoHack Edutech (May – Aug 2024): responsive web components from Figma designs
+🌱 Highlights
+Open-source contributor to Stirling PDF
+250+ problems solved on LeetCode
+📫 Let's Connect
 
----
+Open to AI application developer and backend engineer roles.
 
-##  Featured Projects
-- ** sprinboot-crud ** – A CRUD API built using Spring Boot and MySQL  
-- ** E-commerce SpringBoot ** – A beginner-friendly e-commerce backend using Spring MVC & Hibernate  
-- ** FirstChange ** – A simple HTML project, great for quick demos  
-- ** Veritas AI ** – Implementations of core design patterns in Java
-
----
-
-##  Currently Working On
-- Deepening my knowledge in **Spring Boot microservices**  
-- Practicing **Data Structures & Algorithms** for coding interviews  
-- Contributing to **open-source projects** and improving code quality
-
----
-
-##  Get in Touch
-- **LinkedIn:*https://www.linkedin.com/in/tharun-prakash-g/?lipi=urn%3Ali%3Apage%3Ad_flagship3_feed%3B%2FP9PfZIwSU%2BthtOd0QZkzg%3D%3D*   
-- **Email:** tharunprakash999@gmail.com
-- **LeetCode:** https://leetcode.com/u/unkSNnMRt3/
----
-
-⭐ Thanks for stopping by! Check out more of my work on [my GitHub profile](https://github.com/tharun694)
-
-
+LinkedIn · Email
